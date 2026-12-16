@@ -1,8 +1,4 @@
 
-| Ticker   |   Price |   RSI |   Strike |   Premium | Period Yield %   | Annualized %   | Protection %   |
-|:---------|--------:|------:|---------:|----------:|:-----------------|:---------------|:---------------|
-| AAPL     |  331.37 |  26.4 |    342.5 |      0.37 | 0.11%            | 20.4%          | 0.11%          |
+No data met filters.
 
-| Ticker   |   Price |   RSI |   Strike |   Premium | Period Yield %   | Annualized %   | Protection %   |
-|:---------|--------:|------:|---------:|----------:|:-----------------|:---------------|:---------------|
-| AAPL     |  331.37 |  26.4 |    342.5 |      0.37 | 0.11%            | 20.4%          | 0.11%          |
+No data met filters.
